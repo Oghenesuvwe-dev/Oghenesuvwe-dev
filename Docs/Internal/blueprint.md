@@ -1,7 +1,7 @@
-# Suvwe portfolio — execution blueprint
+# Dev portfolio — execution blueprint
 
 ## Objective
-Operate the existing React + TypeScript + Vite portfolio exclusively on GitHub Pages at https://oghenesuvwe-dev.github.io/Suvwe/.
+Operate the existing React + TypeScript + Vite portfolio exclusively on GitHub Pages at https://oghenesuvwe-dev.github.io/Dev/.
 
 ## Architecture
 ```mermaid
@@ -24,7 +24,7 @@ flowchart TD
 5. Operations: document ownership, deployment path, external dependencies and rollback through Git history.
 
 ## Quality gates
-- All generated assets resolve below /Suvwe/.
+- All generated assets resolve below /Dev/.
 - No required runtime asset points to the domain root.
 - Navigation, theme switch, CV, profiles and project links work on mobile and desktop.
 - Site degrades gracefully if GitHub API activity or external CV hosting is unavailable.
