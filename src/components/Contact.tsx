@@ -6,25 +6,25 @@ const contactLinks = [
   {
     name: 'LinkedIn',
     url: 'https://www.linkedin.com/in/oghenesuvwe',
-    icon: `${import.meta.env.BASE_URL}icons/linkedin .svg`,
+    icon: `${import.meta.env.BASE_URL}icons/linkedin.svg`,
     color: 'hover:bg-blue-600',
   },
   {
     name: 'X (Twitter)',
     url: 'https://x.com/0ghenesuvwe',
-    icon: `${import.meta.env.BASE_URL}icons/x .svg`,
+    icon: `${import.meta.env.BASE_URL}icons/x.svg`,
     color: 'hover:bg-black',
   },
   {
     name: 'Email',
     url: 'mailto:Oghenesuvweomashone@proton.me',
-    icon: `${import.meta.env.BASE_URL}icons/proton .svg`,
+    icon: `${import.meta.env.BASE_URL}icons/proton.svg`,
     color: 'hover:bg-purple-600',
   },
   {
     name: 'GitHub',
     url: 'https://github.com/Oghenesuvwe-dev',
-    icon: `${import.meta.env.BASE_URL}icons/github .svg`,
+    icon: `${import.meta.env.BASE_URL}icons/github.svg`,
     color: 'hover:bg-gray-800',
   },
 ];
