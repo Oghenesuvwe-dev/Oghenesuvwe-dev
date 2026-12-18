@@ -1,67 +1,62 @@
-# Oghenesuvwe Omashone
+# Suvwe — Professional Portfolio
 
-## Cloud & Full-Stack Engineer(with .Ts) | ML & AI | SRE / Automation | FinOps
+Personal engineering portfolio for **Oghenesuvwe Omashone**. The site presents professional focus, selected engineering work, experience, skills, credentials and ways to connect.
 
-I build cloud platforms, ML, AI-enabled systems and automation with a focus on reliability, scalability and cost efficiency.
+**Live website:** https://oghenesuvwe-dev.github.io/Suvwe/  
+**Source:** https://github.com/Oghenesuvwe-dev/Suvwe
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oghenesuvwe-omashone)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://oghenesuvwe.netlify.app)
-[![Email](https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:Oghenesuvweomashone@proton.me)
-[![Credly](https://img.shields.io/badge/Credly-FF6B35?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/oghenesuvwe-dev)
+## Professional focus
 
-## GitHub Activity
+I build cloud platforms, AI/ML-enabled systems and automation with a focus on reliability, scalability, security and cost efficiency. My work spans cloud and platform engineering, FinOps, infrastructure as code, full-stack development, AI agents and technical documentation.
 
-![GitHub Activity](./public/activity-chart.svg)
+## Work across my profiles
 
-## Selected Engineering Work
+| Area | Selected work | Profile |
+|---|---|---|
+| Cloud & infrastructure | Terraform AWS ECS Fargate, ProEngineOps, AWS Well-Architected labs | [GitHub](https://github.com/Oghenesuvwe-dev) |
+| AI & agent systems | IntelliNemoAgent, Synapse Lead Agent, X-FluxAgent | [GitHub repositories](https://github.com/Oghenesuvwe-dev?tab=repositories) |
+| SaaS & product engineering | MyPathway2Global, AtlanticRDP, NemoRDP, Eco and other product builds | [GitHub](https://github.com/Oghenesuvwe-dev) |
+| Professional profile | Career history, engineering updates and professional network | [LinkedIn](https://www.linkedin.com/in/oghenesuvwe-omashone) |
+| Credentials | FinOps, cloud and related learning achievements | [Credly](https://www.credly.com/users/oghenesuvwe-dev) |
+| Public engineering activity | Repositories, code and contribution activity | [GitHub profile](https://github.com/Oghenesuvwe-dev) |
 
-### [Terraform AWS ECS Fargate](https://github.com/Oghenesuvwe-dev/Terraform-AWS-ECS-fargate)
-Secure containerized web application deployment on AWS using Terraform, with infrastructure defined and provisioned as code.
+Project names above are a short portfolio index, not a claim that every project is production-deployed. Visit each repository for its current status and documentation.
 
-### [IntelliNemoAgent](https://github.com/Oghenesuvwe-dev/IntelliNemoAgent)
-Intelligent infrastructure co-pilot powered by NVIDIA NIM and Nemo Retriever for AI-assisted infrastructure workflows.
+## Website sections
 
-### [Synapse Lead Agent](https://github.com/Oghenesuvwe-dev/Synapse-lead-Agent)
-Autonomous AI agent for CRM automation that researches, enriches and prioritizes leads in SuiteCRM.
+- **Introduction:** engineering positioning and CV access.
+- **About:** professional summary and working focus.
+- **Selected projects:** representative cloud, AI, automation and product engineering work.
+- **GitHub activity:** contribution chart and repository signals.
+- **Experience:** professional and independent engineering experience.
+- **Skills:** cloud, infrastructure, development and FinOps capabilities.
+- **Certifications and badges:** credentials and recognition with verification links where available.
+- **Contact:** GitHub, LinkedIn, X and email.
 
-### [ProEngineOps](https://github.com/Oghenesuvwe-dev/ProEngineOps)
-GitOps-based multi-cluster Kubernetes management with FluxCD and production-oriented infrastructure automation.
+## Run locally
 
-## Core Engineering
+Requirements: Node.js 20 or newer and npm.
 
-**Cloud Architecture**  
-AWS · Azure · Oracle Cloud · GCP
+```bash
+npm ci
+npm run dev
+npm run lint
+npm run build
+npm run preview
+```
 
-**Platform & Infrastructure**  
-Kubernetes · Docker · Terraform · **Ansible** · Helm · GitHub Actions
+## Deployment: GitHub Pages only
 
-**ML & AI Engineering**  
-**LangChain** · **Model Context Protocol (MCP)** · NVIDIA NIM · Hugging Face · AI agents · RAG / retrieval workflows
+This is a Vite project site deployed at `/Suvwe/`. Vite's `base` is configured accordingly. The workflow in `.github/workflows/deploy-pages.yml` builds `dist/` and deploys it with GitHub Pages Actions.
 
-**Full-Stack Engineering**  
-Python · C#/.NET · TypeScript · React · Node.js
+Repository Settings → Pages → Build and deployment → Source must be **GitHub Actions**. No Netlify account, build hook, or deployment is required.
 
-**FinOps & Analytics**  
-Cloud cost optimization · Financial governance · Power BI · SQL · Python automation
+See [deployment guide](Docs/github-pages.md) and [portfolio content guide](Docs/portfolio-content.md).
 
-## Certifications & Recognition
+## Technology
 
-- **FinOps Certified Practitioner (FOCP)** — Financial operations expertise
-- **Oracle Cloud Infrastructure 2025 Certified** — Cloud infrastructure expertise
-- **AWS Well-Architected Proficient** — Cloud architecture best practices
-- **Microsoft Guinness World Record Holder** — AI learning achievement
+React · TypeScript · Vite · Tailwind CSS · Framer Motion · GitHub Actions · GitHub Pages
 
-## About
+## License
 
-I work across cloud architecture, platform engineering, ML/AI systems, full-stack development and FinOps. My focus is on turning complex technical requirements into systems that are reliable, scalable, secure and economically sustainable.
-
-## Let's Connect
-
-- **LinkedIn:** [oghenesuvwe-omashone](https://www.linkedin.com/in/oghenesuvwe-omashone)
-- **Email:** [Oghenesuvweomashone@proton.me](mailto:Oghenesuvweomashone@proton.me)
-- **Credly:** [View Certifications](https://www.credly.com/users/oghenesuvwe-dev)
-- **Portfolio:** [oghenesuvwe.netlify.app](https://oghenesuvwe.netlify.app)
-
----
-
-*Building cloud platforms, ML/AI systems and automation that balance engineering excellence with operational and financial efficiency.*
+See [LICENSE](LICENSE).
