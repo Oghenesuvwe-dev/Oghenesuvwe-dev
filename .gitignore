@@ -7,34 +7,24 @@ build/
 
 # Environment variables
 .env
-.env.local
-.env.production
+.env.*
+!.env.example
 
 # Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 
-# OS generated files
+# OS and IDE
 .DS_Store
 Thumbs.db
-
-# IDE files
 .vscode/
 .idea/
 
-# Deployment
+# Local deployment state
 .netlify/
-
-# Markdown files (except README)
-*.md
-!README.md
 
 # Temporary files
 *.csv
 *.tmp
 *.cache
-
-# Test files
-*.test.js
-*.spec.js
