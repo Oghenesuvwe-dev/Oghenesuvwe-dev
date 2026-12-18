@@ -1,9 +1,9 @@
-# Suvwe — Professional Portfolio
+# Dev — Professional Portfolio
 
 Personal engineering portfolio for **Oghenesuvwe Omashone**. The site presents professional focus, selected engineering work, experience, skills, credentials and ways to connect.
 
-**Live website:** https://oghenesuvwe-dev.github.io/Suvwe/  
-**Source:** https://github.com/Oghenesuvwe-dev/Suvwe
+**Live website:** https://oghenesuvwe-dev.github.io/Dev/  
+**Source:** https://github.com/Oghenesuvwe-dev/Dev
 
 ## Professional focus
 
@@ -47,7 +47,7 @@ npm run preview
 
 ## Deployment: GitHub Pages only
 
-This is a Vite project site deployed at `/Suvwe/`. Vite's `base` is configured accordingly. The workflow in `.github/workflows/deploy-pages.yml` builds `dist/` and deploys it with GitHub Pages Actions.
+This is a Vite project site deployed at `/Dev/`. Vite's `base` is configured accordingly. The workflow in `.github/workflows/deploy-pages.yml` builds `dist/` and deploys it with GitHub Pages Actions.
 
 Repository Settings → Pages → Build and deployment → Source must be **GitHub Actions**. No Netlify account, build hook, or deployment is required.
 
